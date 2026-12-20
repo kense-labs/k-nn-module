@@ -1,6 +1,6 @@
 package {
     name = "nn_module"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1701 K 层与参数注册 (科学计算与智能 / 神经网络)"
